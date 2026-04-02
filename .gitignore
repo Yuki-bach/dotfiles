@@ -1,0 +1,17 @@
+# 最初にすべての階層のファイルを無視します
+### all ignore ###
+/*
+/.**
+/**/*
+/**/.**
+
+### not ignore ###
+!/.gitignore
+!/.claude/
+!/.claude/CLAUDE.md
+!/.claude/settings.json
+!/.claude/commands/
+!/.claude/commands/**
+!/.claude/skills/
+!/.claude/skills/**
+!install.sh
